@@ -1,1 +1,111 @@
-# Jana-surprise
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>For Jana ♡</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
+body{min-height:100svh;background:radial-gradient(circle at 20% 20%,#ffdbe8 0,#f6b8ce 28%,#8f5877 75%,#3d2037 100%);color:#fff;overflow:hidden}
+button{font:inherit} .wrap{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:24px 24px calc(32px + env(safe-area-inset-bottom))}
+.card{width:min(430px,100%);min-height:min(720px,88svh);max-height:92svh;position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.28);border-radius:30px;background:rgba(34,12,30,.34);backdrop-filter:blur(18px);box-shadow:0 25px 80px rgba(35,8,25,.45);display:flex;flex-direction:column}
+.progress{display:flex;gap:6px;padding:20px 20px 10px}.dot{height:4px;flex:1;border-radius:99px;background:rgba(255,255,255,.22);transition:.4s}.dot.active{background:#fff}
+.slide{flex:1;display:none;align-items:center;justify-content:center;text-align:center;padding:34px 29px 34px;animation:in .55s ease}.slide.active{display:flex}
+.content{width:100%}@keyframes in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.kicker{font:600 11px/1.2 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;opacity:.75;margin-bottom:18px}
+h1{font-size:42px;line-height:1.05;margin:0 0 20px;text-shadow:0 3px 25px rgba(0,0,0,.25)}h2{font-size:29px;line-height:1.12;margin:0 0 18px}p{font-size:18px;line-height:1.65;margin:12px 0;color:rgba(255,255,255,.93)}
+.poem{font-style:italic;font-size:20px;line-height:1.65;margin:20px auto;max-width:340px}.small{font-size:15px;opacity:.72}
+.heart{font-size:54px;display:block;margin-bottom:10px;animation:pulse 1.7s infinite}@keyframes pulse{50%{transform:scale(1.1)}}
+.btns{display:flex;flex-direction:column;gap:11px;margin-top:25px}.btn{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.13);color:#fff;padding:15px 18px;border-radius:999px;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.22)}
+.next{position:relative;z-index:5;margin:0 22px calc(32px + env(safe-area-inset-bottom));border:0;background:#fff;color:#5c2948;padding:15px;border-radius:999px;font-weight:700;cursor:pointer;box-shadow:0 8px 25px rgba(0,0,0,.2)}.next:active{transform:scale(.98)}
+.hidden{display:none}.reveal{margin-top:20px;animation:in .6s ease}.tiny{font:13px Arial,sans-serif;opacity:.55;margin-top:15px}
+.spark{position:absolute;inset:0;pointer-events:none;overflow:hidden}.spark span{position:absolute;font-size:13px;opacity:.45;animation:float 8s linear infinite}@keyframes float{from{transform:translateY(110vh) rotate(0);opacity:0}15%{opacity:.5}to{transform:translateY(-15vh) rotate(180deg);opacity:0}}
+</style>
+</head>
+<body>
+<div class="wrap"><div class="card">
+<div class="spark" id="spark"></div>
+<div class="progress" id="progress"></div>
+
+<section class="slide active"><div class="content">
+<div class="kicker">A tiny surprise for you</div><span class="heart">♡</span>
+<h1>Hey Jana…</h1>
+<p>I made something for you.</p>
+<p class="small">No scrolling away. No cheating. Tap your way through it. 🤍</p>
+</div></section>
+
+<section class="slide"><div class="content">
+<div class="kicker">One little confession</div>
+<h2>You know what your laugh does to me?</h2>
+<p>It makes everything feel lighter.</p>
+<p>When I see you laughing, I swear I feel like the happiest man in the world — like for those few seconds, nothing else matters.</p>
+<div class="poem">“If happiness ever needed a sound,<br>I'd choose your laugh.”</div>
+</div></section>
+
+<section class="slide"><div class="content">
+<div class="kicker">And then there was us</div>
+<h2>Do you remember when I proposed to you? 🥹</h2>
+<p>That moment lives in my heart in the softest little corner.</p>
+<p>I didn't know that one question could become the beginning of so many smiles, conversations, memories… and feelings I still don't know how to fit into words.</p>
+<div class="poem">“Some moments pass with time.<br>Ours became a part of me.”</div>
+</div></section>
+
+<section class="slide"><div class="content">
+<div class="kicker">Things only you could make cute</div>
+<h2>“toke maar kheno ai?” 😭</h2>
+<p>Brooo, the way you say that in Memoni. 😂</p>
+<p>And then there's you going <i>“M high”</i>, scolding me, and somehow ending up telling me <i>“you're so cuteeee.”</i></p>
+<p class="small">You have absolutely no idea how adorable you are when you do these things.</p>
+</div></section>
+
+<section class="slide"><div class="content">
+<div class="kicker">But if I had to choose…</div>
+<h2>Your eyes.</h2>
+<p>Man… your eyes feel like a beautiful dream I somehow got lucky enough to find.</p>
+<div class="poem">“I could look at your eyes for a thousand years<br>and still feel like I arrived too early.”</div>
+<p>And honestly? I don't think there's one particular thing I love about you.</p>
+<p>I love <i>you</i>. The whole you. Every little version.</p>
+</div></section>
+
+<section class="slide"><div class="content">
+<div class="kicker">A question</div>
+<h2>Do you actually know how much I love you?</h2>
+<div class="btns">
+<button class="btn" onclick="answer('I think I do')">I think I do 🤍</button>
+<button class="btn" onclick="answer('Not enough')">Not enough 😭</button>
+</div>
+<div id="answer" class="reveal hidden"></div>
+</div></section>
+
+<section class="slide"><div class="content">
+<div class="kicker">Then let me put it simply</div>
+<p>I don't love only the perfect moments.</p>
+<p>I love the laughing, the random talks, the silly things you say, the way you scold me, the little memories, the moments when we don't even need anything special to make a day feel special.</p>
+<div class="poem">“You became a beautiful part of my ordinary days,<br>and somehow made them feel extraordinary.”</div>
+<p>That's the thing about you, Jana. You don't just make me smile. You make life feel softer.</p>
+</div></section>
+
+<section class="slide"><div class="content">
+<div class="kicker">One last thing</div>
+<span class="heart">♥</span>
+<h2>If you ever wonder what place you have in my heart…</h2>
+<p>It's not a temporary little corner.</p>
+<p>It's the place where your laugh lives, where your eyes live, where that proposal lives, where all your “M high” and “you're so cuteeee” moments live.</p>
+<div class="poem">“If my heart were a sky,<br>you'd be the part that never stops glowing.”</div>
+<p>And if I could give you one thing tonight, it would be the ability to see yourself for one moment the way I see you.</p>
+<p><b>Maybe then you'd finally understand why I adore you so much.</b></p>
+</div></section>
+
+<button class="next" id="next" onclick="nextSlide()">Tap to continue ♡</button>
+</div></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')], progress=document.getElementById('progress'), next=document.getElementById('next');
+let i=0;
+slides.forEach((_,n)=>{let d=document.createElement('span');d.className='dot'+(n===0?' active':'');progress.appendChild(d)});
+function show(n){slides[i].classList.remove('active');i=(n+slides.length)%slides.length;slides[i].classList.add('active');[...progress.children].forEach((d,k)=>d.classList.toggle('active',k===i));next.textContent=i===slides.length-1?'Start again ♡':'Tap to continue ♡';}
+function nextSlide(){show(i===slides.length-1?0:i+1)}
+function answer(x){const a=document.getElementById('answer');a.classList.remove('hidden');a.innerHTML=x==='I think I do'?'<p>Then I hope this little page reminded you anyway. Because I could write a thousand pages and still find another reason to adore you. 🤍</p>':'<p>Then I guess I have a little more convincing to do… so here is the truth: <b>you mean more to me than I know how to put into words.</b> 🤍</p>';document.querySelectorAll('.btn').forEach(b=>b.disabled=true)}
+const spark=document.getElementById('spark');for(let n=0;n<18;n++){const s=document.createElement('span');s.textContent=['♡','✦','·','♥'][n%4];s.style.left=Math.random()*100+'%';s.style.animationDelay=(-Math.random()*8)+'s';s.style.animationDuration=(6+Math.random()*6)+'s';spark.appendChild(s)}
+</script>
+</body>
+</html>
